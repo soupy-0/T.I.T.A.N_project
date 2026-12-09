@@ -64,19 +64,19 @@ interface ReadingPoint {
 }
 
 interface TitanAppProps {
-    brandTitle: string
-    backgroundColor: string
-    surfaceColor: string
-    accentColor: string
-    textColor: string
-    mutedColor: string
-    sidebarColor: string
-    borderColor: string
-    successColor: string
-    warningColor: string
-    cyanColor: string
-    font: any
-    simulationEnabled: boolean
+    brandTitle?: string
+    backgroundColor?: string
+    surfaceColor?: string
+    accentColor?: string
+    textColor?: string
+    mutedColor?: string
+    sidebarColor?: string
+    borderColor?: string
+    successColor?: string
+    warningColor?: string
+    cyanColor?: string
+    font?: any
+    simulationEnabled?: boolean
     style?: React.CSSProperties
 }
 
